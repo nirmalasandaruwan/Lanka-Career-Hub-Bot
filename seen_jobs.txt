@@ -1135,3 +1135,5 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000094&jc=0001576
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=2&ac=0000000019&jc=0001576795&ec=0000000019
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=3&ac=0000000019&jc=0001576794&ec=0000000019
 https://www.rajayejobs.com/2026/11/bank-management-trainees-regional.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001577116&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001577115&ec=DEFZZZ
