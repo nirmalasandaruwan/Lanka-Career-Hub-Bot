@@ -1140,3 +1140,6 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001577115&
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000439&jc=0001577221&ec=0000000581
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000439&jc=0001577220&ec=0000000581
 https://jobvacanciesinsl.blogspot.com/2026/12/management-trainee-rdb-vacancies-2026.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000476&jc=0001577483&ec=0000000631
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001577482&ec=DEFZZZ
+https://www.plusinfo.lk/2026/12/excise-inspectors-jobs-open-limited.html
