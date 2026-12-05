@@ -1175,3 +1175,5 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001579241&
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001579240&ec=DEFZZZ
 https://www.plusinfo.lk/2026/12/graduate-nursing-training-interview.html
 https://www.plusinfo.lk/2026/12/health-ministry-hsep-project-driver.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001579244&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000049&jc=0001579243&ec=0000000069
