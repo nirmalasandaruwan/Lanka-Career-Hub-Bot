@@ -1205,3 +1205,8 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001576647&
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001575168&ec=DEFZZZ
 https://www.plusinfo.lk/2026/12/wijaya-kumaratunga-memorial-hospital.html
 https://www.plusinfo.lk/2026/12/lanka-electricity-company-pvt-ltd-leco_02109429062.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=2&ac=DEFZZZ&jc=0001575160&ec=DEFZZZ
+https://www.plusinfo.lk/2026/12/moratuwa-university-uom-job-vacancies.html
+https://www.plusinfo.lk/2026/12/central-cultural-fund-ccf-job-vacancies.html
+https://www.plusinfo.lk/2026/12/finance-economic-development-ministry.html
+https://www.plusinfo.lk/2026/12/national-salt-ltd-nsl-vacancies-2026.html
