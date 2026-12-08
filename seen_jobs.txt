@@ -1214,3 +1214,9 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001579588&
 https://xpress.jobs/jobs/view/360948/assistant-manager-corporate-sales-consumer-durables-singer-sri-lanka-plc
 https://xpress.jobs/jobs/view/360946/assistant-manager-sales-apparel-solutions-singer-sri-lanka-plc
 https://www.plusinfo.lk/2026/12/government-gazette-paper-for-20261204.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001579633&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001579629&ec=DEFZZZ
+https://jobvacanciesinsl.blogspot.com/2026/12/executive-logistics-inbound-cbl-foods.html
+https://jobvacanciesinsl.blogspot.com/2026/12/area-sales-manager-cargills-food.html
+https://jobvacanciesinsl.blogspot.com/2026/12/intern-human-resources-mas-holdings.html
+https://jobvacanciesinsl.blogspot.com/2026/12/associate-customer-care-kapruka.html
