@@ -1247,3 +1247,5 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001580687&
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001580657&ec=DEFZZZ
 https://xpress.jobs/jobs/view/362191/finance-administration-assistant-colombo-the-colombo-picture-palace-pvt-ltd
 https://www.plusinfo.lk/2026/12/uva-province-bed-graduate-teacher.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001580829&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001580827&ec=DEFZZZ
