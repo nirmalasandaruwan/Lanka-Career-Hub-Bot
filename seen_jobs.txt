@@ -1253,3 +1253,10 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000029&jc=0001581
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000399&jc=0001581082&ec=0000000525
 https://www.plusinfo.lk/2026/12/mso-appointment-list-open-exam-2024.html
 https://www.plusinfo.lk/2026/12/airport-aviation-services-aasl-job.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001581237&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001581236&ec=DEFZZZ
+https://jobvacanciesinsl.blogspot.com/2026/12/administrative-assistant-distilleries.html
+https://jobvacanciesinsl.blogspot.com/2026/12/production-supervisor-samson.html
+https://jobvacanciesinsl.blogspot.com/2026/12/supervisor-damro.html
+https://jobvacanciesinsl.blogspot.com/2026/12/stores-assistant-supervisor-perera-sons.html
+https://www.plusinfo.lk/2026/12/lanka-salt-ltd-lsl-job-vacancies-2026.html
