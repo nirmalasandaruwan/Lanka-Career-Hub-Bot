@@ -1267,3 +1267,5 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000041&jc=0001581
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000041&jc=0001581649&ec=0000000442
 https://www.plusinfo.lk/2026/12/amana-bank-internship-job-vacancies-2026.html
 https://www.plusinfo.lk/2026/12/government-gazette-paper-for-20261211.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000385&jc=0001581663&ec=0000000505
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001581660&ec=DEFZZZ
