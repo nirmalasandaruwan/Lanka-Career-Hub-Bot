@@ -1299,3 +1299,7 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000343&jc=0001581
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000343&jc=0001581678&ec=0000000458
 https://www.plusinfo.lk/2026/12/nsbm-job-vacancies-2026-professors.html
 https://www.plusinfo.lk/2026/12/national-youth-services-council-nysc.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000049&jc=0001581714&ec=0000000312
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000419&jc=0001581712&ec=0000000552
+https://www.plusinfo.lk/2026/12/airport-aviation-services-aasl.html
+https://www.rajayejobs.com/2026/12/garden-labourer-telecommunications.html
