@@ -1303,3 +1303,5 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000049&jc=0001581
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000419&jc=0001581712&ec=0000000552
 https://www.plusinfo.lk/2026/12/airport-aviation-services-aasl.html
 https://www.rajayejobs.com/2026/12/garden-labourer-telecommunications.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001581923&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001581922&ec=DEFZZZ
