@@ -1305,3 +1305,6 @@ https://www.plusinfo.lk/2026/12/airport-aviation-services-aasl.html
 https://www.rajayejobs.com/2026/12/garden-labourer-telecommunications.html
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001581923&ec=DEFZZZ
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001581922&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000064&jc=0001582180&ec=0000000603
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000094&jc=0001582179&ec=0000000111
+https://www.plusinfo.lk/2026/12/state-pharmaceuticals-corporation-spmc.html
