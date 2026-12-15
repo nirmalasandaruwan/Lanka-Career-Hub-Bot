@@ -1308,3 +1308,9 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001581922&
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000064&jc=0001582180&ec=0000000603
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000094&jc=0001582179&ec=0000000111
 https://www.plusinfo.lk/2026/12/state-pharmaceuticals-corporation-spmc.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001582416&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001582415&ec=DEFZZZ
+https://jobvacanciesinsl.blogspot.com/2026/12/assistant-accountant-araliya-green-city.html
+https://www.plusinfo.lk/2026/12/justice-ministry-job-vacancies-2027.html
+https://www.plusinfo.lk/2026/12/co-operative-wholesale-establishment.html
+https://www.plusinfo.lk/2026/12/social-security-board-ssb-job-vacancies.html
