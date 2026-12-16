@@ -1324,3 +1324,6 @@ https://www.plusinfo.lk/2026/12/land-development-corporation-slldc.html
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000419&jc=0001582719&ec=0000000552
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001582718&ec=DEFZZZ
 https://www.plusinfo.lk/2026/12/nations-trust-bank-ntb-job-vacancies.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000419&jc=0001582867&ec=0000000552
+https://www.plusinfo.lk/2026/12/transport-ministry-rda-job-vacancies.html
+https://www.rajayejobs.com/2026/12/quantity-surveyor-hr-and-administration.html
