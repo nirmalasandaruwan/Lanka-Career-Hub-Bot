@@ -1356,3 +1356,8 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000421&jc=0001534
 https://www.plusinfo.lk/2026/12/excise-superintendent-limited-exam.html
 https://www.plusinfo.lk/2026/12/slas-open-common-competitive-exam.html
 https://www.plusinfo.lk/2026/12/kdu-degree-courses-foreign-day-scholars.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001583758&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001583757&ec=DEFZZZ
+https://www.plusinfo.lk/2026/12/sampath-bank-internship-job-vacancies.html
+https://www.plusinfo.lk/2026/12/pundaluoya-co-operative-society-mpcs.html
+https://www.plusinfo.lk/2026/12/government-gazette-paper-for-20261218.html
