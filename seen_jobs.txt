@@ -1426,3 +1426,5 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001584760&
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001584759&ec=DEFZZZ
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000261&jc=0001585044&ec=0000000343
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001585043&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000387&jc=0001585061&ec=0000000508
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001585060&ec=DEFZZZ
