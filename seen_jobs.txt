@@ -1525,3 +1525,5 @@ http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001586981&
 http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001586980&ec=DEFZZZ
 https://www.plusinfo.lk/2027/01/southern-province-bed-graduate-teacher.html
 https://www.plusinfo.lk/2027/01/colombo-lotus-tower-management-company.html
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001586286&ec=DEFZZZ
+http://topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=0000000390&jc=0001587054&ec=0000000672
